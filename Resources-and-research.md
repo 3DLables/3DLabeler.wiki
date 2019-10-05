@@ -10,3 +10,5 @@ https://www.youtube.com/watch?v=6g4O5UOH304
 ## Niababel
 [Niababel](https://nipy.org/nibabel/) for reading `.mnc` files.
 https://terbium.io/2017/12/matplotlib-3d/
+## ipyvol
+https://ipyvolume.readthedocs.io/en/latest/index.html

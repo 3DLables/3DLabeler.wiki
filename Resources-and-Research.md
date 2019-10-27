@@ -16,3 +16,5 @@ https://www.youtube.com/watch?v=6g4O5UOH304
 https://terbium.io/2017/12/matplotlib-3d/
 ## ipyvol
 https://ipyvolume.readthedocs.io/en/latest/index.html
+## SciPy ndimage
+- https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.zoom.html#scipy.ndimage.zoom

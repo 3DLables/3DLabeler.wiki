@@ -18,3 +18,7 @@ https://terbium.io/2017/12/matplotlib-3d/
 https://ipyvolume.readthedocs.io/en/latest/index.html
 ## SciPy ndimage
 - https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.zoom.html#scipy.ndimage.zoom
+
+# How-To
+## How to make a library
+- https://code.tutsplus.com/tutorials/how-to-write-package-and-distribute-a-library-in-python--cms-28693
